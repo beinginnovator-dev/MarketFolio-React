@@ -1,0 +1,2 @@
+# Development-only market data adapter
+Uses the unofficial yfinance Python package for quote snapshots and OHLC candles. Install with `pip install -r requirements.txt`, then run `python app.py`. Endpoints: `/api/market/quotes?symbols=RELIANCE,TCS` and `/api/market/candles?symbol=RELIANCE&interval=1d&period=2y`. This is not a Yahoo-supported API or data licence. Data may be delayed or unavailable; confirm permissions before public/commercial use.
